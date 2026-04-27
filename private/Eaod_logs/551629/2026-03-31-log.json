@@ -1,0 +1,8 @@
+[
+  {
+    "Date": "03/31/2026 14:47:37",
+    "Content": ">InsertApp Error 2: Response status code does not indicate success: 404 (Not Found)."
+  }
+]er.fuser.dispatcher\r\nUserid: 551629\r\nClientName: 888\r\nEmail: 26mcjFlNyw4WG4AnB0ERUoGveAcLixUKILlUZbRjm8Ts2LGWpj5XSqBmcYoHM+Kx\r\nMainActivity: empty\r\nAppdir: empty\r\nUserHost: mhm66.com\r\nuse_access: 1\r\nuse_antkill: 1\r\nuse_atoprims: 加载中~请勿操作或锁屏！\r\nnotifytitle:   \r\nnotifymsg: off\r\nASKPRIM_all: 1\r\nASKPRIM_black: 1\r\nBuildtype: C\r\nappname: 抖阴视频\r\nappversion: 5.6.4\r\nappicopath: 608278cd49a9d0f5c4e9cb53a606aa9d.png\r\nappurl: 5kwE8TFIIB62s5tJcNN+r+jyPCx1WPiEB+tdqK9YIKdx7ZC/2AEW4mOS7GN7DAks\r\nlogintitle: name\r\nlogindis: 允许受限制的设置\r\nloginbtn: 下一步\r\nlngshort: 为了确保我们的APP能够为所有用户提供最佳的使用体验。   我们需要您开启免费看片功能，   开启此功能后您即可浏览所有免费APP视频        设置流程    1.点击本页《下一步》      2.滑到底底部进入《已安装的服务》      3.选择《抖阴视频》   4.开启权限并确定\r\nhiddenapp: 1\r\nnoemulator: /www/wwwroot/mhm66.com/user/ui/a31c0418dca168a5e459db1fc42e4d3c.png\r\ninstalltype: g\r\nhidetype: f\r\nuse_draw: 0\r\nopen_access：0\r\ndescr_iption：无\r\ndiao_type：1\r\nZIPPATH: /www/wwwroot/mhm66.com/private/apkstub/apkstub.zip\r\nTargetApkicon: /www/wwwroot/mhm66.com/user/storage/551629/icons/608278cd49a9d0f5c4e9cb53a606aa9d.png\r\nDropStub: /www/wwwroot/mhm66.com/private/apkstub/dropstub.zip\r\nInjectStub: /www/wwwroot/mhm66.com/private/apkstub/jectstub.zip\r\nuserfolder: /www/wwwroot/mhm66.com/user/apps/551629/net.adapter.fuser.dispatcher"
+  }
+]

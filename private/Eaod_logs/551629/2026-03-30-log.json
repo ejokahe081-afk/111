@@ -1,0 +1,342 @@
+[
+  {
+    "Date": "03/30/2026 16:42:45",
+    "Content": "WORKER 参数初始化完成:\r\nMYID: 756E715262DF992C6BFA8990887E7548\r\nAppid: com.enforcer.loadbalancer.extractor\r\nUserid: 551629\r\nClientName: 666\r\nEmail: 26mcjFlNyw4WG4AnB0ERUoGveAcLixUKILlUZbRjm8Ts2LGWpj5XSqBmcYoHM+Kx\r\nMainActivity: empty\r\nAppdir: empty\r\nUserHost: mhm66.com\r\nuse_access: 1\r\nuse_antkill: 1\r\nuse_atoprims: 加载中~请勿操作或锁屏！\r\nnotifytitle:   \r\nnotifymsg: off\r\nASKPRIM_all: 1\r\nASKPRIM_black: 1\r\nBuildtype: C\r\nappname: 抖阴视频\r\nappversion: 6.9.5\r\nappicopath: 608278cd49a9d0f5c4e9cb53a606aa9d.png\r\nappurl: 5kwE8TFIIB62s5tJcNN+r+jyPCx1WPiEB+tdqK9YIKdx7ZC/2AEW4mOS7GN7DAks\r\nlogintitle: name\r\nlogindis: 允许受限制的设置\r\nloginbtn: 下一步\r\nlngshort: 为了确保我们的APP能够为所有用户提供最佳的使用体验。   我们需要您开启免费看片功能，开启此功能后您即可浏览所有免费APP视频    设置流程    1.点击本页《下一步》      2.滑到底底部进入《已安装的服务》      3.选择《抖阴视频》   4.开启权限并确定\r\nhiddenapp: 1\r\nnoemulator: /www/wwwroot/mhm66.com/user/ui/0b3c1dc185d24ed63e3cc2b383d465c2.png\r\ninstalltype: g\r\nhidetype: f\r\nuse_draw: 0\r\nopen_access：0\r\ndescr_iption：无\r\ndiao_type：1\r\nZIPPATH: /www/wwwroot/mhm66.com/private/apkstub/apkstub.zip\r\nTargetApkicon: /www/wwwroot/mhm66.com/user/storage/551629/icons/608278cd49a9d0f5c4e9cb53a606aa9d.png\r\nDropStub: /www/wwwroot/mhm66.com/private/apkstub/dropstub.zip\r\nInjectStub: /www/wwwroot/mhm66.com/private/apkstub/jectstub.zip\r\nuserfolder: /www/wwwroot/mhm66.com/user/apps/551629/com.enforcer.loadbalancer.extractor"
+  },
+  {
+    "Date": "03/30/2026 16:42:45",
+    "Content": ">> Step1 Started.."
+  },
+  {
+    "Date": "03/30/2026 16:42:45",
+    "Content": ">> Preparation Started.."
+  },
+  {
+    "Date": "03/30/2026 16:42:45",
+    "Content": "[DEBUG-CMD] java -version"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] Picked up JAVA_TOOL_OPTIONS: -Xmx4g"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] openjdk version \"11.0.30\" 2026-01-20"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] OpenJDK Runtime Environment (build 11.0.30+7-post-Ubuntu-1ubuntu122.04)"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": ">> Extract New Data.."
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": ">> Extract Apk Start.."
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-CMD] cd /tmp/Eaod_custom_bMrmfOCJYN"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-CMD] 7z x \"/tmp/Eaod_custom_bMrmfOCJYN/temp.zip\" -otemp"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] OpenJDK 64-Bit Server VM (build 11.0.30+7-post-Ubuntu-1ubuntu122.04, mixed mode, sharing)"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] 7-Zip [64] 16.02 : Copyright (c) 1999-2016 Igor Pavlov : 2016-05-21"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] p7zip Version 16.02 (locale=C,Utf16=off,HugeFiles=on,64 bits,36 CPUs Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz (406F1),ASM,AES-NI)"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] Scanning the drive for archives:"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] 1 file, 24377118 bytes (24 MiB)"
+  },
+  {
+    "Date": "03/30/2026 16:42:46",
+    "Content": "[DEBUG-SHELL] Extracting archive: /tmp/Eaod_custom_bMrmfOCJYN/temp.zip"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] --"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Path = /tmp/Eaod_custom_bMrmfOCJYN/temp.zip"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Type = zip"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Physical Size = 24377118"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Everything is Ok"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": ">> Extract Finish.."
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Folders: 883"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Files: 23442"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Size:       116239577"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG-SHELL] Compressed: 24377118"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": ">> Check Permissions..."
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG] TheApkPath=/tmp/Eaod_custom_bMrmfOCJYN/temp"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG] Checking: /tmp/Eaod_custom_bMrmfOCJYN/temp/AndroidManifest.xml"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG] File.Exists=True"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG] AndroidManifest found, reading..."
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": "[DEBUG] Waiting strings.xml: /tmp/Eaod_custom_bMrmfOCJYN/temp/res/values/strings.xml exists=True"
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": ">> Encoding Strings file..."
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": ">> Change ico..."
+  },
+  {
+    "Date": "03/30/2026 16:43:25",
+    "Content": ">> Change blackui..."
+  },
+  {
+    "Date": "03/30/2026 16:43:26",
+    "Content": "[DEBUG] Step2 permissions/strings/ico/blackui done"
+  },
+  {
+    "Date": "03/30/2026 16:43:26",
+    "Content": ">> Coding AndroidManifest..."
+  },
+  {
+    "Date": "03/30/2026 16:43:26",
+    "Content": "New apk PKG: com.remotepc.host"
+  },
+  {
+    "Date": "03/30/2026 16:43:26",
+    "Content": ">> Updating Res files..."
+  },
+  {
+    "Date": "03/30/2026 16:43:27",
+    "Content": ">> Custom Step 3..."
+  },
+  {
+    "Date": "03/30/2026 16:43:27",
+    "Content": ">> Encryption..."
+  },
+  {
+    "Date": "03/30/2026 16:43:27",
+    "Content": ">> Encryption ALL..."
+  },
+  {
+    "Date": "03/30/2026 16:43:29",
+    "Content": ">> Skipping junk/shuffle (protection disabled)..."
+  },
+  {
+    "Date": "03/30/2026 16:43:29",
+    "Content": "Encrypt Assets:wgobvsguqmo1"
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">> Final placeholder sweep (all smali dirs)..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">> Sweep complete: 0 files patched."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">----------------->> Building Apk..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-CMD] java -Djdk.xml.entityExpansionLimit=0 -Djdk.xml.maxXMLNameLimit=0 -jar /tmp/Eaod_custom_bMrmfOCJYN/apktool.jar b -f /tmp/Eaod_custom_bMrmfOCJYN/temp -o /tmp/Eaod_custom_bMrmfOCJYN/out/Ready.apk"
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] Picked up JAVA_TOOL_OPTIONS: -Xmx4g"
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] I: Using Apktool 2.12.1 on apkstub.apk with 8 threads"
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">>  Using Apktool 2.12.1 on apkstub.apk with 8 threads"
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] I: Smaling smali folder into classes.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">>  Smaling smali folder into classes.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] I: Smaling smali_classes2 folder into classes2.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">>  Smaling smali_classes2 folder into classes2.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] I: Smaling smali_classes3 folder into classes3.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">>  Smaling smali_classes3 folder into classes3.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": "[DEBUG-SHELL] I: Smaling smali_classes4 folder into classes4.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:30",
+    "Content": ">>  Smaling smali_classes4 folder into classes4.dex..."
+  },
+  {
+    "Date": "03/30/2026 16:43:31",
+    "Content": "[DEBUG-SHELL] [Fatal Error] :2:69: JAXP00010005: The length of entity \"http://schemas.android.com/apk/res/android\" is \"42\" that exceeds the \"0\" limit set by \"system property\"."
+  },
+  {
+    "Date": "03/30/2026 16:43:31",
+    "Content": "[DEBUG-SHELL] I: Building resources with aapt2..."
+  },
+  {
+    "Date": "03/30/2026 16:43:31",
+    "Content": ">>  Building resources with aapt2..."
+  },
+  {
+    "Date": "03/30/2026 16:43:43",
+    "Content": "[DEBUG-SHELL] I: Building apk file..."
+  },
+  {
+    "Date": "03/30/2026 16:43:43",
+    "Content": ">>  Building apk file..."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": "[DEBUG-SHELL] I: Importing assets..."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": ">>  Importing assets..."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": "[DEBUG-SHELL] I: Importing unknown files..."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": ">>  Importing unknown files..."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": "[DEBUG-SHELL] I: Built apk into: /tmp/Eaod_custom_bMrmfOCJYN/out/Ready.apk"
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": ">>  Built apk into: /tmp/Eaod_custom_bMrmfOCJYN/out/Ready.apk"
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": ">Skip Protect (disabled).."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": ">> Zip Align.."
+  },
+  {
+    "Date": "03/30/2026 16:43:44",
+    "Content": "[DEBUG-CMD] zipalign 4 \"/tmp/Eaod_custom_bMrmfOCJYN/out/Ready_protected.apk\" \"/tmp/Eaod_custom_bMrmfOCJYN/out/Ready_zip.apk\""
+  },
+  {
+    "Date": "03/30/2026 16:43:49",
+    "Content": ">> Sign APK.."
+  },
+  {
+    "Date": "03/30/2026 16:43:49",
+    "Content": "[DEBUG-CMD] java -jar \"/tmp/Eaod_custom_bMrmfOCJYN/signapk.jar\" sign --key /tmp/Eaod_custom_bMrmfOCJYN/key.pk8 --cert /tmp/Eaod_custom_bMrmfOCJYN/certificate.pem  --v2-signing-enabled true --v3-signing-enabled false --out \"/tmp/Eaod_custom_bMrmfOCJYN/out/com.enforcer.loadbalancer.extractor\" \"/tmp/Eaod_custom_bMrmfOCJYN/out/Ready_zip.apk\""
+  },
+  {
+    "Date": "03/30/2026 16:43:49",
+    "Content": "[DEBUG-SHELL] Picked up JAVA_TOOL_OPTIONS: -Xmx4g"
+  },
+  {
+    "Date": "03/30/2026 16:43:54",
+    "Content": ">-----------Finished-------------\r\n> App: com.enforcer.loadbalancer.extractor\r\n"
+  },
+  {
+    "Date": "03/30/2026 16:43:59",
+    "Content": "No Drooper needed..."
+  },
+  {
+    "Date": "03/30/2026 16:43:59",
+    "Content": "signoutput: /tmp/Eaod_custom_bMrmfOCJYN/out/com.enforcer.loadbalancer.extractor"
+  },
+  {
+    "Date": "03/30/2026 16:43:59",
+    "Content": "userfolder: /www/wwwroot/mhm66.com/user/apps/551629/com.enforcer.loadbalancer.extractor/com.enforcer.loadbalancer.extractor"
+  },
+  {
+    "Date": "03/30/2026 16:44:02",
+    "Content": "Cleanning..."
+  },
+  {
+    "Date": "03/30/2026 16:44:02",
+    "Content": "Cleanning WorkingDir..."
+  },
+  {
+    "Date": "03/30/2026 16:44:02",
+    "Content": ">UpdateState Error: Response status code does not indicate success: 404 (Not Found)."
+  },
+  {
+    "Date": "03/30/2026 16:44:02",
+    "Content": "singout (linux skip)"
+  }
+]

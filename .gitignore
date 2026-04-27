@@ -1,0 +1,23 @@
+.env
+node_modules/
+vendor/
+
+# 整个大数据目录（必须忽略）
+user/
+private/	
+# 日志
+*.log
+error_log.txt
+app_logs/
+api/error_logs/
+
+# 敏感文件
+configs/passwords.txt
+
+# 临时/测试
+api/ws/mov_check.txt
+api/ws/mov_connect.txt
+api/ws/error_log.txt
+
+# 数据库
+*.sql
